@@ -16,8 +16,8 @@ const SEGREDO = 'minha_chave_super_secreta_123';
 // Nosso banco de dados de mentirinha
 const usuarioCadastrado = {
     id: 1,
-    username: 'aluno',
-    password: '123'
+    username: 'giovanna',
+    password: '1234'
 };
 app.post('/login', (req, res) => {
     const { username, password } = req.body;
